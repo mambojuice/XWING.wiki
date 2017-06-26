@@ -85,12 +85,12 @@ And here's a more advanced example:
 
 	<commands>
 		<command id="save_xml" title="Save installer info" mode="save" path="C:\XWING_test.xml"/>
-		<command id="cleanup_temp" title="Cleanup temp folder" mode="execute" path="[[env:comspec]]" parameters="/c del /q/s [[env:temp]]"/>
+		<command id="cleanup_temp" title="Cleanup temp folder" mode="execute" path="[[env:comspec]]" arguments="/c del /q/s [[env:temp]]"/>
 		<command id="batch_test" title="Executing batch file" mode="execute" path="pingtest.cmd"/>
-		<command id="errormsg_test" title="Delete a file" mode="execute" path="[[env:comspec]]" parameters="/c exit 1">
+		<command id="errormsg_test" title="Delete a file" mode="execute" path="[[env:comspec]]" arguments="/c exit 1">
 			<errormsg>Unable to find the file to delete! You should try again</errormsg>
 		</command>
-		<command id="ping2" title="Ping test 2" mode="execute" path="[[env:comspec]]" parameters="/c ping localhost"/>
+		<command id="ping2" title="Ping test 2" mode="execute" path="[[env:comspec]]" arguments="/c ping localhost"/>
 	</commands>
 
 	<screens stage="after">
