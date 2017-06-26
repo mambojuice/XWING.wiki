@@ -1,6 +1,6 @@
 `XWing.exe [Path to XML file]`
 
-Regardless of command line parameters, XWING will default to logging in the TEMP folder unless otherwise specified in your definition file.
+XWING will default to logging in the TEMP folder unless otherwise specified in your definition file in the [general](https://github.com/mambojuice/XWING/wiki/Definition-File-Components#node-general) section.
 
 ### No parameters
 
