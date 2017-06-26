@@ -6,7 +6,7 @@ Save will save a value to file.
 
 Execute will execute a file. Any non-zero exit code will be considered a failure unless additional valid exit codes are specified.
 
-Additional attributes for <command mode="execute">:
+Additional attributes for `<command mode="execute">`:
 
 Name       | Required? | Description | Default Value
 ---------- | --------- | ----------- | -------------
