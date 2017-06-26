@@ -162,7 +162,7 @@ See Field Types below for more details on the different options available for ea
 
 Name	| Required?	| Description	| Default Value
 ------- | ------------- | ------------- | -------------
-type    | Yes           | Valid Field Type | N/A
+type    | Yes           | Valid [field type](https://github.com/mambojuice/XWING/wiki/Field-Types) | N/A
 
 Additional attributes apply depending on field type.
 
