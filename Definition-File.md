@@ -42,7 +42,7 @@ Here's an example of a very minimal definition file:
 
 And here's a more advanced example:
 
-```
+```xml
 <wizard>
 	<general title="[[title]]" width="640" height="480" log="XWING_advanced.log" />
 
