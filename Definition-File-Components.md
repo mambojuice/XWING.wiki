@@ -102,7 +102,7 @@ If an undefined function is referenced, an empty string will be returned.
 Name    | Required? | Description      | Default Value
 ------- | --------- | ---------------- | --------------
 name    | Yes       | Name of the variable | N/A
-action  | Yes       | Valid function action. | N/A
+action  | Yes       | Valid [function action.](https://github.com/mambojuice/XWING/wiki/Variables-and-Functions#function-actions) | N/A
 
 Additional attributes vary depending on the function action specified.
 
