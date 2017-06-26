@@ -4,8 +4,8 @@ XWING is a tool for displaying a friendly user wizard based on an XML definition
 
 ## Contents
 * [Invoking XWING](https://github.com/mambojuice/XWING/wiki/Invoking-XWING)
-* Definition File
-  * Examples
+* [Definition File](https://github.com/mambojuice/XWING/wiki/Definition-File)
+  * [Examples](https://github.com/mambojuice/XWING/wiki/Definition-File#examples)
 * Definition File Components
 * Variables and Functions
 
