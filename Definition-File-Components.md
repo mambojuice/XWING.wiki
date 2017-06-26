@@ -23,11 +23,12 @@ This node defines the general settings for your wizard.
 
 ## Attributes
 
-Name	Required?	Description	Default Value
-title	Yes	Title of the wizard	N/A
-log	No	Path to log file	%temp%\[definition file name]_[timestamp].log
-width	No	Width of GUI window	640
-height	No	Height of GUI window	480
+Name	| Required?	| Description	| Default Value
+------- | ------------- | ------------- | --------------
+title	| Yes           | Title of the wizard | N/A
+log     | No            | Path to log file | %temp%\\[definition file name]_[timestamp].log
+width   | No            | Width of GUI window | 640
+height  | No            | Height of GUI window | 480
 
 ## Child Nodes
 
@@ -53,7 +54,7 @@ Required: No
 
 This node defines a single variable.
 
-Variables are referenced elsewhere in the definition file by using [[name]] in place of part or all of a string.
+Variables are referenced elsewhere in the definition file by using \[\[name\]\] in place of part or all of a string.
 
 If an undefined variable is referenced, an empty string will be returned.
 
@@ -157,8 +158,10 @@ See Field Types below for more details on the different options available for ea
 
 ## Attributes
 
-Name	Required?	Description	Default Value
-type	Yes	Valid Field Type	N/A
+Name	| Required?	| Description	| Default Value
+------- | ------------- | ------------- | -------------
+type    | Yes           | Valid Field Type | N/A
+
 Additional attributes apply depending on field type.
 
 ## Child Nodes
@@ -187,10 +190,12 @@ Each command node defines an individual command to execute. Commands are not sor
 
 ## Attributes
 
-Name	Required?	Description	Default Value
-id	yes	Unique identifier for the command. Not displayed, only used for identifying in XML and logging.	N/A
-title	no	Friendly name of command for displaying the progress.	(blank)
-mode	yes	Valid command mode	N/A
+Name  | Required?	| Description	| Default Value
+----- | ------------- | ------------- | ------------------
+id    | yes           | Unique identifier for the command. Not displayed, only used for identifying in XML and logging. | N/A
+title | no            | Friendly name of command for displaying the progress. | (blank)
+mode  | yes           | Valid command mode | N/A
+
 Additional attributes apply depending on command mode.
 
 ## Child Nodes
