@@ -194,7 +194,7 @@ Name  | Required?	| Description	| Default Value
 ----- | ------------- | ------------- | ------------------
 id    | yes           | Unique identifier for the command. Not displayed, only used for identifying in XML and logging. | N/A
 title | no            | Friendly name of command for displaying the progress. | (blank)
-mode  | yes           | Valid command mode | N/A
+mode  | yes           | Valid [command mode](https://github.com/mambojuice/XWING/wiki/Command-modes) | N/A
 
 Additional attributes apply depending on command mode.
 
