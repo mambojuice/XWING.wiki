@@ -20,8 +20,8 @@ XWING is a tool for displaying a friendly user wizard based on an XML definition
   * [Command](https://github.com/mambojuice/XWING/wiki/Definition-File-Components#node-command)
   * [Errormsg](https://github.com/mambojuice/XWING/wiki/Definition-File-Components#node-errormsg)
 * [Variables and Functions](https://github.com/mambojuice/XWING/wiki/Variables-and-Functions)
-* Field types
-* Command modes
+* [Field types](https://github.com/mambojuice/XWING/wiki/Field-Types)
+* [Command modes](https://github.com/mambojuice/XWING/wiki/Command-modes)
 
 ## About / Credits
 
