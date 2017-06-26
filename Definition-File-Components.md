@@ -58,6 +58,8 @@ Variables are referenced elsewhere in the definition file by using \[\[name\]\] 
 
 If an undefined variable is referenced, an empty string will be returned.
 
+Environment variables can be used without having to define them in your XML. See [Environment Variables](https://github.com/mambojuice/XWING/wiki/Variables-and-Functions#environment-variables)
+
 ## Attributes
 
 Name   | Required?	| Description    | Default Value
